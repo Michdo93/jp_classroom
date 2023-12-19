@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+    <include file="$(find-pkg-share jp_class_gazebo)/launch/start_world.launch.py">
+        <arg name="world" value="$(find-pkg-share jp_class_gazebo)/worlds/jpclass.world"/>
+        <arg name="gzweb" value="False"/>
+    </include>
+
+
+</launch>
